@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation</title> 
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'script': ['"Great Vibes"', 'cursive'],
+                        'body': ['"Montserrat"', 'sans-serif'],
+                    },
+                    colors: {
+                        'wedding-gold': '#D4AF37',
+                        'wedding-pink': '#FAD0C4',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-body text-gray-700 antialiased overflow-x-hidden bg-stone-50">
+
+    <div id="petals-container"></div>
+
+    <div id="loader" class="fixed inset-0 bg-white z-50 flex flex-col items-center justify-center transition-opacity duration-500">
+        <i class="fas fa-heart text-4xl text-red-500 animate-bounce"></i>
+        <p class="mt-4 text-gray-500">Đang tải tình yêu...</p>
+    </div>
+
+    <div id="music-control" class="fixed bottom-4 right-4 z-40 bg-white p-3 rounded-full shadow-lg cursor-pointer border-2 border-wedding-gold hidden">
+        <i id="music-icon" class="fas fa-music text-wedding-gold text-xl"></i>
+        <audio id="bg-music" loop></audio>
+    </div>
+
+    <section id="hero" class="relative h-screen w-full flex flex-col justify-center items-center text-center text-white bg-cover bg-center bg-no-repeat bg-fixed">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-black/60"></div>
+        
+        <div class="relative z-10 px-4 drop-shadow-lg">
+            <p id="hero-greeting" class="uppercase tracking-widest mb-4 text-sm md:text-base animate-fade-in-up">Trân trọng kính mời</p>
+            <h1 class="font-script text-6xl md:text-8xl mb-4 animate-fade-in-up delay-100">
+                <span id="hero-groom"></span> <span class="text-wedding-gold">&</span> <span id="hero-bride"></span>
+            </h1>
+            <p id="hero-date" class="text-xl md:text-2xl mt-4 border-t border-b border-white inline-block py-2 animate-fade-in-up delay-200 font-light"></p>
+            
+            <div id="countdown" class="flex justify-center gap-4 mt-12 animate-fade-in-up delay-300">
+                </div>
+        </div>
+        <div class="absolute bottom-10 animate-bounce z-10">
+            <i class="fas fa-chevron-down text-2xl"></i>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 -z-10 opacity-10" style="background-image: url('https://www.transparenttextures.com/patterns/cubes.png');"></div>
+
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-script text-6xl text-wedding-gold mb-4">Love Story</h2>
+                <p class="text-gray-500 italic text-lg">Tình yêu là sự đồng điệu lạ kỳ của hai trái tim</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-16">
+                <div class="glass-card p-8 rounded-2xl text-center w-full md:w-1/3 transform hover:-translate-y-2 transition duration-500">
+                    <div class="relative w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden border-4 border-white shadow-2xl">
+                        <img id="groom-img" src="" alt="Groom" class="w-full h-full object-cover">
+                    </div>
+                    <h3 id="groom-name" class="text-3xl font-script text-gray-800 mb-2"></h3>
+                    <p id="groom-desc" class="text-gray-600 leading-relaxed"></p>
+                </div>
+                
+                <div class="text-5xl text-wedding-gold animate-pulse">
+                    <i class="fas fa-heart"></i>
+                </div>
+
+                <div class="glass-card p-8 rounded-2xl text-center w-full md:w-1/3 transform hover:-translate-y-2 transition duration-500">
+                    <div class="relative w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden border-4 border-white shadow-2xl">
+                        <img id="bride-img" src="" alt="Bride" class="w-full h-full object-cover">
+                    </div>
+                    <h3 id="bride-name" class="text-3xl font-script text-gray-800 mb-2"></h3>
+                    <p id="bride-desc" class="text-gray-600 leading-relaxed"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-24 bg-white px-4">
+        <div class="text-center mb-16">
+            <h2 class="font-script text-6xl text-wedding-gold">Khoảnh Khắc Hạnh Phúc</h2>
+        </div>
+        <div id="gallery-grid" class="container mx-auto grid grid-cols-2 md:grid-cols-4 gap-4">
+    </section>
+
+    <section id="events" class="py-24 bg-wedding-pink bg-opacity-20 px-4">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-script text-6xl text-wedding-gold">Sự Kiện</h2>
+            </div>
+            <div id="event-list" class="flex flex-wrap justify-center gap-8">
+                </div>
+        </div>
+    </section>
+
+    <section id="banking" class="py-24 bg-white px-4">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-16">
+                <h2 class="font-script text-6xl text-wedding-gold">Hộp Mừng Cưới</h2>
+                <p class="mt-4 text-gray-500 text-lg">Gửi trọn yêu thương đến cô dâu chú rể</p>
+            </div>
+            <div id="bank-list" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                </div>
+        </div>
+    </section>
+
+    <section id="rsvp" class="py-24 bg-gray-900 text-white px-4 relative">
+        <div class="container mx-auto max-w-lg relative z-10">
+            <div class="text-center mb-8">
+                <h2 class="font-script text-6xl text-wedding-gold mb-2">Xác Nhận Tham Dự</h2>
+                <p class="text-gray-300">Sự hiện diện của bạn là niềm vinh hạnh của chúng tôi</p>
+            </div>
+            
+            <form id="rsvp-form" class="space-y-4 bg-white/10 backdrop-blur-md p-8 rounded-xl border border-white/20 shadow-2xl">
+                <div>
+                    <label class="block text-sm font-bold mb-2">Tên của bạn</label>
+                    <input type="text" name="Name" required class="w-full p-3 bg-gray-800 border border-gray-600 rounded text-white focus:outline-none focus:border-wedding-gold">
+                </div>
+                <div>
+                    <label class="block text-sm font-bold mb-2">Số điện thoại</label>
+                    <input type="tel" name="Phone" required class="w-full p-3 bg-gray-800 border border-gray-600 rounded text-white focus:outline-none focus:border-wedding-gold">
+                </div>
+                <div class="flex gap-4">
+                    <div class="w-1/2">
+                        <label class="block text-sm font-bold mb-2">Số người</label>
+                        <select name="GuestCount" class="w-full p-3 bg-gray-800 border border-gray-600 rounded text-white">
+                            <option value="1">1 người</option>
+                            <option value="2">2 người</option>
+                            <option value="3">3 người</option>
+                            <option value="4">4 người</option>
+                            <option value="5">5 người</option>
+                        </select>
+                    </div>
+                    <div class="w-1/2">
+                        <label class="block text-sm font-bold mb-2">Khách phía</label>
+                        <select name="Side" class="w-full p-3 bg-gray-800 border border-gray-600 rounded text-white">
+                            <option value="Nhà Trai">Nhà Trai</option>
+                            <option value="Nhà Gái">Nhà Gái</option>
+                            <option value="Bạn Chung">Bạn Chung</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-bold mb-2">Lời chúc</label>
+                    <textarea name="Message" rows="3" class="w-full p-3 bg-gray-800 border border-gray-600 rounded text-white focus:outline-none focus:border-wedding-gold"></textarea>
+                </div>
+                <button type="submit" id="btn-submit" class="w-full bg-wedding-gold text-white font-bold py-3 rounded hover:bg-yellow-600 transition duration-300 transform hover:scale-105">
+                    GỬI XÁC NHẬN
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white py-8 text-center">
+        <p class="font-script text-3xl text-wedding-gold" id="footer-names"></p>
+        <p class="text-xs text-gray-500 mt-2">Thank you!</p>
+    </footer>
+
+    <div id="toast" class="fixed top-5 right-5 bg-green-500 text-white px-6 py-3 rounded shadow-lg transform translate-x-full transition-transform duration-300 z-50">
+        Đã sao chép số tài khoản!
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

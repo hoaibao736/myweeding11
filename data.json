@@ -1,0 +1,72 @@
+{
+  "config": {
+    "googleScriptUrl": "YOUR_GOOGLE_SCRIPT_URL_HERE",
+    "musicAutoplay": true,
+    "musicUrl": "https://www.bensound.com/bensound-music/bensound-love.mp3"
+  },
+  "meta": {
+    "title": "Hoài Bảo & Thúy Nguyệt | Wedding Invitation",
+    "favicon": "💖"
+  },
+  "hero": {
+    "groom": "Hoài Bảo",
+    "bride": "Thúy Nguyệt",
+    "date": "2025-12-24T18:00:00",
+    "bgImage": "https://images.pexels.com/photos/2253870/pexels-photo-2253870.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    "greeting": "We Are Getting Married"
+  },
+  "about": {
+    "groom": {
+      "name": "Phạm Hoài Bảo",
+      "nickname": "Bảo 2000",
+      "description": "Chàng trai sinh năm 2000, khô khan nhưng yêu thương vợ hết lòng. Thích code, game và... rửa bát.",
+      "image": "https://img.freepik.com/free-photo/groom-putting-ring-bride-s-finger_1157-338.jpg"
+    },
+    "bride": {
+      "name": "Nguyễn Thị Thúy Nguyệt",
+      "nickname": "Nguyệt 2k",
+      "description": "Cô nàng sinh năm 2000, dịu dàng và đảm đang. Thích nấu ăn, du lịch và hay dỗi vu vơ.",
+      "image": "https://img.freepik.com/free-photo/beautiful-bride-with-bouquet_1157-123.jpg"
+    }
+  },
+  "events": [
+    {
+      "title": "Lễ Thành Hôn",
+      "time": "09:00 - 24/12/2025",
+      "location": "Tư gia Nhà Trai",
+      "address": "Số 10, Ngõ 1, Quận Cầu Giấy, Hà Nội",
+      "mapLink": "https://goo.gl/maps/example1"
+    },
+    {
+      "title": "Tiệc Cưới",
+      "time": "17:30 - 24/12/2025",
+      "location": "Trung tâm tiệc cưới White Palace",
+      "address": "Phạm Văn Đồng, Hà Nội",
+      "mapLink": "https://goo.gl/maps/example2"
+    }
+  ],
+  "banking": [
+    {
+      "id": "groom-bank",
+      "title": "Mừng cưới Chú Rể",
+      "bankName": "MB Bank",
+      "accountName": "PHAM HOAI BAO",
+      "accountNumber": "99998888",
+      "qrImage": "https://upload.wikimedia.org/wikipedia/commons/d/d0/QR_code_for_mobile_English_Wikipedia.svg"
+    },
+    {
+      "id": "bride-bank",
+      "title": "Mừng cưới Cô Dâu",
+      "bankName": "Vietcombank",
+      "accountName": "NGUYEN THI THUY NGUYET",
+      "accountNumber": "11112222",
+      "qrImage": "https://upload.wikimedia.org/wikipedia/commons/d/d0/QR_code_for_mobile_English_Wikipedia.svg"
+    }
+  ],
+  "gallery": [
+    "https://images.pexels.com/photos/2253870/pexels-photo-2253870.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "https://images.pexels.com/photos/313707/pexels-photo-313707.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "https://images.pexels.com/photos/265856/pexels-photo-265856.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "https://images.pexels.com/photos/1024993/pexels-photo-1024993.jpeg?auto=compress&cs=tinysrgb&w=600"
+  ]
+}
